@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karan Bhadja — Automation &amp; Robotics Engineer</title>
+<meta name="description" content="Portfolio of Karan Rakeshkumar Bhadja — Automation &amp; Robotics Engineer and AI/ML Developer.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a href="#home" class="logo">KB<span class="dot">.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark/light theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button id="nav-toggle" class="icon-btn menu-btn" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section id="home" class="hero container">
+    <div class="hero-content reveal">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Karan Bhadja</h1>
+      <p class="hero-role">Automation &amp; Robotics Engineer <span class="sep">·</span> AI/ML Developer</p>
+      <p class="hero-desc">M.Sc. student in Automation &amp; Robotics at TU Dortmund, building autonomous
+        navigation systems, optimization pipelines, and data-driven ML solutions.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="assets/resume.pdf" class="btn btn-outline" download>Download CV</a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section container">
+    <h2 class="section-title reveal"><span class="num">01.</span> About Me</h2>
+    <div class="about-grid reveal">
+      <div class="about-text">
+        <p>I'm a Master's student in Automation &amp; Robotics at TU Dortmund, working at the intersection
+          of robotics, automation, and applied machine learning. My experience spans autonomous
+          navigation (ROS2, SLAM, path planning), industrial robot control (UR10), Bayesian optimization
+          for bioprocess engineering, and end-to-end ML pipelines for real-world data problems.</p>
+        <p>I enjoy turning research-grade methods into reliable, well-tested systems — from reproducible
+          Docker pipelines to a peer-reviewed publication co-authored during my research assistantship.
+          Currently based in Dortmund, Germany, and open to opportunities in robotics and automation R&amp;D.</p>
+        <ul class="about-facts">
+          <li><strong>Location</strong> Dortmund, Germany</li>
+          <li><strong>Focus</strong> Robotics, Automation, AI/ML</li>
+          <li><strong>Languages</strong> English, German (A1/A2), Hindi</li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <div class="about-card-inner">
+          <span class="avatar-initials">KB</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section container">
+    <h2 class="section-title reveal"><span class="num">02.</span> Skills</h2>
+    <div class="skills-grid reveal">
+      <div class="skill-card">
+        <h3>Robotics &amp; Automation</h3>
+        <p>ROS / ROS2, SLAM, UR10 Control, Path Planning (A*, RRT, PRM), Kinematics, Control Engineering, Gazebo</p>
+      </div>
+      <div class="skill-card">
+        <h3>AI &amp; Machine Learning</h3>
+        <p>PyTorch, Scikit-learn, XGBoost, Deep Learning (CNNs), Computer Vision, LLM Evaluation, Reinforcement Learning</p>
+      </div>
+      <div class="skill-card">
+        <h3>Data &amp; Analytics</h3>
+        <p>SQL, Data Modeling, Bayesian Optimization, KPI Development, Feature Engineering, Automated Error Analysis</p>
+      </div>
+      <div class="skill-card">
+        <h3>Programming &amp; Tools</h3>
+        <p>Python, C/C++, MATLAB/Simulink, Docker, Git, CI/CD (Jenkins), MLflow, DVC, Linux (Ubuntu)</p>
+      </div>
+      <div class="skill-card">
+        <h3>Embedded &amp; IoT</h3>
+        <p>Arduino, ESP8266/ESP32, LiDAR, Sensor Data Acquisition, MQTT, Wireless Protocols</p>
+      </div>
+      <div class="skill-card">
+        <h3>Reporting &amp; Docs</h3>
+        <p>Technical Status Reports, Project Documentation, MS Office (Advanced), Peer-Reviewed Publication</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section container">
+    <h2 class="section-title reveal"><span class="num">03.</span> Projects</h2>
+    <p class="map-hint reveal">Select a node to trace a path from start to project — the way a planner like A*
+      or RRT would explore a map.</p>
+    <div class="project-map reveal">
+      <div class="map-visual" id="map-visual">
+        <svg id="map-svg" viewBox="0 0 640 420" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <defs>
+            <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r="1" class="dot"></circle>
+            </pattern>
+          </defs>
+          <rect width="640" height="420" fill="url(#dotgrid)"></rect>
+          <g id="edges"></g>
+          <g class="start-node" transform="translate(50,210)">
+            <circle r="10"></circle>
+            <text y="28" text-anchor="middle">START</text>
+          </g>
+        </svg>
+        <div class="map-nodes" id="map-nodes"></div>
+      </div>
+      <div class="project-detail" id="project-detail" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="experience" class="section container">
+    <h2 class="section-title reveal"><span class="num">04.</span> Experience &amp; Education</h2>
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <div class="timeline-date">Jan 2025 – Jan 2026</div>
+        <div class="timeline-body">
+          <h3>Research Assistant — Data Analysis &amp; Reporting</h3>
+          <p class="timeline-sub">SRM Institute of Science and Technology, India · Supervised by Dr. Arun C.</p>
+          <p>Co-authored a peer-reviewed paper published by Springer, evaluating trade-offs between prompt
+            engineering and fine-tuning to minimize data anomalies and hallucinations.</p>
+          <p class="timeline-note">Publication: "From Prompts to Contexts: Analysis of LLM's Strengths and
+            Weaknesses in Capturing Nuance." Springer, 2026.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2025 – Present</div>
+        <div class="timeline-body">
+          <h3>M.Sc. Automation and Robotics</h3>
+          <p class="timeline-sub">TU Dortmund University, Germany</p>
+          <p>Focus: Computer Vision, Robotics, Control Engineering.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2021 – 2025</div>
+        <div class="timeline-body">
+          <h3>B.Tech in Artificial Intelligence</h3>
+          <p class="timeline-sub">SRM Institute of Science and Technology, India</p>
+          <p>Focus: Machine Learning, Data Analysis, and Computer Vision.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section container">
+    <h2 class="section-title reveal"><span class="num">05.</span> Get In Touch</h2>
+    <div class="contact-box reveal">
+      <p>I'm always happy to connect on robotics, automation, or AI/ML projects and opportunities.
+        The fastest way to reach me is by email.</p>
+      <div class="contact-links">
+        <a href="mailto:karan.bhadja003.email@gmail.com" class="btn btn-primary">karan.bhadja003.email@gmail.com</a>
+      </div>
+      <div class="social-links">
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener">GitHub</a>
+        <span class="phone">+49 155 1094 5015</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year"></span> Karan Rakeshkumar Bhadja. Built with HTML, CSS &amp; JS.</p>
+    <button id="back-to-top" class="icon-btn" aria-label="Back to top">↑</button>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="case-modal-overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" id="modal-close" aria-label="Close case study">&times;</button>
+    <div class="modal-content" id="modal-content"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
